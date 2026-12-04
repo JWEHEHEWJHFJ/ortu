@@ -1,5 +1,5 @@
 
-// Terakhir dikirim dari Apps Script: 04/12/2026 09.35.34 WITA (GANJIL)
+// Terakhir dikirim dari Apps Script: 04/12/2026 09.40.09 WITA (GANJIL)
 window.SISWA_DATA = {
   "GANJIL": {
     "12345": {
@@ -711,7 +711,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@14@1@0@0@0@1#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@3@0@3@0@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@10@1@2@0@1@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUHAMMAD RISAL",
@@ -744,7 +744,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,92460027@MUHAMMAD RISAL"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -1991,7 +1991,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@4@1@0@0@7@2#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@3@0@0@0@4@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@5@1@0@0@8@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@1@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@4@1@0@0@3@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUH. YUSUF",
@@ -2024,7 +2024,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,3090938788@MUH. YUSUF"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -2247,7 +2247,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@10@0@1@2@3@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@1@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@4@0@1@1@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@12@0@0@1@1@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@2@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@4@0@0@2@2@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "NUR HELDA",
@@ -2280,7 +2280,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,3091494481@NUR HELDA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -2695,7 +2695,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@13@0@0@1@2@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@0@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@11@0@0@1@2@0#Seni Budaya@Hamnan. S.Pd.@9@0@1@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@5@0@1@1@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "RANI",
@@ -2728,7 +2728,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,3094057563@RANI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -4231,7 +4231,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@14@0@0@0@0@2#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@7@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@12@1@0@1@0@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@7@0@0@0@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUH. ARIFANDI",
@@ -4264,7 +4264,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,3101957407@MUH. ARIFANDI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -5767,7 +5767,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@8@1@1@1@0@4#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@1@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@8@3@0@0@3@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@5@2@0@0@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUH. RAYYAN MUMTAZD",
@@ -5800,7 +5800,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,3108664481@MUH. RAYYAN MUMTAZD"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -29639,7 +29639,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@14@0@1@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@8@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@12@0@1@0@1@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@85@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "ANISA UMAR",
@@ -29672,7 +29672,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0107751124@ANISA UMAR"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -29703,7 +29703,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@11@1@0@0@1@2#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@4@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@7@2@0@0@5@0#Seni Budaya@Hamnan. S.Pd.@8@0@1@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@6@1@0@0@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "ARIL",
@@ -29736,7 +29736,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0099864617@ARIL"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -29767,7 +29767,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@13@0@1@1@1@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@5@0@1@1@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@11@1@1@0@1@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@1@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@7@0@0@1@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "AURA SYIPA",
@@ -29800,7 +29800,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0098970396@AURA SYIPA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -29831,7 +29831,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@10@0@1@1@1@2#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@1@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@4@1@2@4@3@0#Seni Budaya@Hamnan. S.Pd.@8@0@0@1@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@6@0@0@0@2@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "FATHIR DWI PUTRA",
@@ -29864,7 +29864,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0106511673@FATHIR DWI PUTRA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -29895,7 +29895,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@13@1@0@0@0@2#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@7@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@11@1@0@0@2@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@6@1@0@0@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "HENDRA ADITYA SAPUTRA",
@@ -29928,7 +29928,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0109988487@HENDRA ADITYA SAPUTRA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -29959,7 +29959,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@8@1@0@0@1@4#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@1@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@6@2@0@0@6@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@4@3@0@0@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "INDRA KURNIAWAN",
@@ -29992,7 +29992,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0096968965@INDRA KURNIAWAN"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30023,7 +30023,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@16@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@7@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@13@1@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@80@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "LISMA",
@@ -30056,7 +30056,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0094539642@LISMA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30087,7 +30087,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@14@0@1@0@1@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@5@0@0@0@2@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@9@0@0@0@5@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@4@1@0@0@3@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MAWAR PAIRI'",
@@ -30120,7 +30120,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0104262842@MAWAR PAIRI'"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30151,7 +30151,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@11@1@1@0@0@3#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@1@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@9@3@0@0@2@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@1@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@4@1@0@1@2@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@85@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUH. FAHRI",
@@ -30184,7 +30184,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0102394932@MUH. FAHRI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30215,7 +30215,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@5@1@0@0@9@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@1@0@0@0@3@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@4@1@0@0@9@0#Seni Budaya@Hamnan. S.Pd.@7@0@0@0@2@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@4@1@0@0@3@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUH. IKHSAN RAMADHAN",
@@ -30248,7 +30248,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0092855611@MUH. IKHSAN RAMADHAN"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30279,7 +30279,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@11@1@0@0@0@3#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@0@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@6@2@0@0@6@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@4@1@0@0@2@1#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUH. ILHAM RIANTO",
@@ -30312,7 +30312,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0108436647@MUH. ILHAM RIANTO"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30343,7 +30343,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@9@2@1@0@0@4#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@0@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@5@4@0@0@5@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@3@1@1@0@3@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUHAMMAD FAHRI",
@@ -30376,7 +30376,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0093940960@MUHAMMAD FAHRI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30407,7 +30407,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@12@0@1@1@2@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@5@0@1@1@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@12@0@1@0@1@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "MUSLIMA",
@@ -30440,7 +30440,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0092011300@MUSLIMA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30471,7 +30471,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@12@1@0@0@1@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@13@0@1@0@0@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@85@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "NASRIANI",
@@ -30504,7 +30504,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,076052576@NASRIANI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30535,7 +30535,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@14@0@0@1@1@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@1@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@12@0@1@1@0@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@1@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@6@0@0@2@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "NIRWANA",
@@ -30568,7 +30568,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0094572583@NIRWANA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30599,7 +30599,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@13@0@1@1@1@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@7@0@0@0@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@12@0@0@1@1@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@1@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@7@0@0@1@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "NUR FADYLAWATI",
@@ -30632,7 +30632,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0092791514@NUR FADYLAWATI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30663,7 +30663,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@6@0@0@6@4@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@1@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@2@0@0@2@3@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@6@1@1@1@5@0#Seni Budaya@Hamnan. S.Pd.@9@0@1@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@7@0@0@1@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "NUR HIKMAWATI",
@@ -30696,7 +30696,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0092057149@NUR HIKMAWATI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30727,7 +30727,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@16@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@7@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@13@1@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@80@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "NURHIDAYAH",
@@ -30760,7 +30760,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0098284072@NURHIDAYAH"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30791,7 +30791,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@8@0@2@2@4@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@3@0@0@0@4@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@7@1@0@1@5@0#Seni Budaya@Hamnan. S.Pd.@8@0@0@1@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@5@1@0@2@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "PUTRI DAMAYANTI",
@@ -30824,7 +30824,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0101962933@PUTRI DAMAYANTI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30855,7 +30855,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@14@0@1@0@1@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@0@0@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@11@1@1@0@1@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "RAHIMA",
@@ -30888,7 +30888,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0093130818@RAHIMA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30919,7 +30919,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@11@0@0@3@2@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@3@0@0@2@2@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@11@0@0@0@3@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@1@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@3@1@0@0@4@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "SHINTIAH",
@@ -30952,7 +30952,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0105249445@SHINTIAH"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -30983,7 +30983,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@16@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@8@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@14@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@80@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "SILFA DAMAYANTI",
@@ -31016,7 +31016,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0102252548@SILFA DAMAYANTI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -31047,7 +31047,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@15@0@1@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@7@0@1@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@13@0@1@0@0@0#Seni Budaya@Hamnan. S.Pd.@10@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@80@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "SITI NOOR AENI",
@@ -31080,7 +31080,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0093133613@SITI NOOR AENI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -31111,7 +31111,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@9@0@1@2@4@0#Pendidikan Agama Islam@Dra. Nurhayati@1@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@5@0@0@2@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@7@1@2@1@3@0#Seni Budaya@Hamnan. S.Pd.@9@0@1@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@6@1@0@0@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "SUCI RAHMADANI",
@@ -31144,7 +31144,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0109815633@SUCI RAHMADANI"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -31175,7 +31175,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@8@2@0@0@2@2#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@5@0@0@0@1@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@9@2@0@0@3@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@5@2@0@0@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "SULTAN",
@@ -31208,7 +31208,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0096556928@SULTAN"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -31239,7 +31239,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@10@1@2@2@1@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@6@0@1@1@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@9@0@3@1@1@0#Seni Budaya@Hamnan. S.Pd.@9@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@5@0@1@1@1@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@80@0@1@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "USMAN THALIB",
@@ -31272,7 +31272,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0091039731@USMAN THALIB"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,T@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
@@ -31303,7 +31303,7 @@ window.SISWA_DATA = {
       "password": "",
       "rawSchedule": "08.50 -  9.50@Ekonomi Minat@Wahida. S.Pd.@*#09.50 - 11.30@Geografi Minat@Andi Fatimah Azzarah.@*#######",
       "rawAttendanceData": "Bahasa Indonesia@Nurhalima H. S.Pd.@8@0@0@0@8@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@4@0@0@0@3@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@9@0@0@0@5@0#Seni Budaya@Hamnan. S.Pd.@8@0@0@0@1@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@8@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
-      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@0@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
+      "rawAssessmentData": "Bahasa Indonesia@Nurhalima H. S.Pd.@1@0@0@0@0@0#Pendidikan Agama Islam@Dra. Nurhayati@0@0@0@0@0@0#Matematika Tingkat Lanjut@@0@0@0@0@0@0#Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@0@0@0@0@0@0#Geografi Minat@Andi Fatimah Azzarah.@0@0@0@0@0@0#Fisika Minat@Rahmawati Said. S.Si@0@0@0@0@0@0#Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@0@0@0@0@0@0#Bahasa Inggris@Haisa Tamrin.S.Pd@0@0@0@0@0@0#Ekonomi Minat@Wahida. S.Pd.@0@0@0@0@0@0#Seni Budaya@Hamnan. S.Pd.@0@0@0@0@0@0#Prakarya dan Kewirausahaan@Jayadi. S.Pd.@0@0@0@0@0@0#Pendidikan Kewarganegaraan@Maryam S. S. Pd@0@0@0@0@0@0#IPS (Sejarah)@Hatifa NB. S.Pd.@0@0@0@0@0@0###########",
       "rawNotesData": "Bahasa Indonesia@Nurhalima H. S.Pd.@N#-%Pendidikan Agama Islam@Dra. Nurhayati@N#-%Matematika Tingkat Lanjut@@N#-%Bhs. Inggris Tingkat Lanjut@Hj. Hasnah B. S.S@N#-%Geografi Minat@Andi Fatimah Azzarah.@N#-%Fisika Minat@Rahmawati Said. S.Si@N#-%Pendidikan Jasmani Olahraga dan Kesehatan@Drs. Nasri@N#-%Bahasa Inggris@Haisa Tamrin.S.Pd@N#-%Ekonomi Minat@Wahida. S.Pd.@N#-%Seni Budaya@Hamnan. S.Pd.@N#-%Prakarya dan Kewirausahaan@Jayadi. S.Pd.@N#-%Pendidikan Kewarganegaraan@Maryam S. S. Pd@N#-%IPS (Sejarah)@Hatifa NB. S.Pd.@N#-%%%%%%%%%%%",
       "nilaiAmbang": "65",
       "nama": "WANDA",
@@ -31336,7 +31336,7 @@ window.SISWA_DATA = {
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,0102738436@WANDA"
       ],
       "nlList": [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+        "Makalah@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,/n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
