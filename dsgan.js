@@ -1,5 +1,5 @@
 
-// Terakhir dikirim dari Apps Script: 12/12/2026 02.09.59 WITA (GANJIL)
+// Terakhir dikirim dari Apps Script: 13/12/2026 02.09.50 WITA (GANJIL)
 window.SISWA_DATA = {
   "GANJIL": {
     "12345": {
